@@ -1,0 +1,7 @@
+# Ignore generated HTML reports and datasets
+*.html linguist-vendored
+*.csv linguist-vendored
+*.json linguist-vendored
+
+# Ensure Python scripts are detected correctly
+*.py linguist-detectable
